@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Сайт за 999 ₽ — портфолио разработчика из Дагестана</title>
+  <meta name="description" content="Лендинг, визитка или портфолио за 999 ₽. Любой стиль на выбор: минимализм, редакционный, брутализм, стекло. Быстро, аккуратно, без подписок и конструкторов.">
+  <meta name="theme-color" content="#060606">
+  <meta property="og:title" content="Сайт за 999 ₽ — портфолио разработчика из Дагестана">
+  <meta property="og:description" content="Подвоха нет. Просто заполняю портфолио. Сайт за 999 ₽ — в любом стиле, который вам нравится.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://h9teyou.github.io/">
+  <meta property="og:image" content="https://h9teyou.github.io/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Жемчужная сфера с двумя чёрными полосами и надпись «Ваш собственный сайт за 999 ₽»">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://h9teyou.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cicada">
+  <link rel="preload" href="fonts/inter-tight-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="hero-bloom-mobile.webp" media="(max-width: 720px)" fetchpriority="high">
+  <link rel="preload" as="image" href="hero-bloom.webp" media="(min-width: 721px)" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .orb-fallback { display: block; }
+      .orb canvas { display: none; }
+    </style>
+  </noscript>
+  <script>
+    document.documentElement.classList.add('js');
+    window.setTimeout(function () {
+      if (window.__revealReady) return;
+      document.querySelectorAll('.reveal:not(.is-in)').forEach(function (el) {
+        el.classList.add('is-in');
+      });
+    }, 2800);
+  </script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav-shell">
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="brand" href="#top" aria-label="Cicada разработчик — наверх">
+        <span class="brand-orb" aria-hidden="true">
+          <canvas id="brandCanvas"></canvas>
+        </span>
+        <span class="brand-name">Cicada</span>
+        <span class="brand-role">разработчик</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#why">Почему 999 ₽</a>
+        <a href="#design">Дизайн</a>
+        <a href="#pluses">Что входит</a>
+      </div>
+
+      <a class="nav-cta" href="https://t.me/sp77d" target="_blank" rel="noopener">
+        Telegram <span class="arr" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="aurora" aria-hidden="true">
+        <div class="bloom"></div>
+        <span class="aurora__scrim"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-visual reveal" style="--d:.08s">
+          <div class="orb" id="heroOrb">
+            <svg class="orb-fallback" viewBox="0 0 400 400" aria-hidden="true">
+              <defs>
+                <radialGradient id="fallbackSphere" cx="34%" cy="28%" r="82%">
+                  <stop offset="0" stop-color="#ffffff"/>
+                  <stop offset=".28" stop-color="#fff7fc"/>
+                  <stop offset=".52" stop-color="#f3e6f6"/>
+                  <stop offset=".74" stop-color="#dfe0f7"/>
+                  <stop offset=".9" stop-color="#c3ccef"/>
+                  <stop offset="1" stop-color="#a9b6e6"/>
+                </radialGradient>
+                <radialGradient id="fallbackPink" cx="74%" cy="32%" r="62%">
+                  <stop offset="0" stop-color="#ffa8d6" stop-opacity=".5"/>
+                  <stop offset="1" stop-color="#ffa8d6" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="fallbackBlue" cx="26%" cy="78%" r="66%">
+                  <stop offset="0" stop-color="#7f9dff" stop-opacity=".45"/>
+                  <stop offset="1" stop-color="#7f9dff" stop-opacity="0"/>
+                </radialGradient>
+                <clipPath id="fallbackClip">
+                  <circle cx="200" cy="200" r="88"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#fallbackClip)">
+                <circle cx="200" cy="200" r="88" fill="url(#fallbackSphere)"/>
+                <circle cx="200" cy="200" r="88" fill="url(#fallbackPink)"/>
+                <circle cx="200" cy="200" r="88" fill="url(#fallbackBlue)"/>
+                <ellipse cx="200" cy="200" rx="88" ry="37" transform="rotate(-24 200 200)" fill="none" stroke="#0a0a0f" stroke-width="14"/>
+                <ellipse cx="200" cy="200" rx="88" ry="45" transform="rotate(58 200 200)" fill="none" stroke="#0a0a0f" stroke-width="12"/>
+              </g>
+              <circle cx="200" cy="200" r="88" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/>
+              <circle cx="176" cy="176" r="10" fill="#fff" opacity=".7"/>
+            </svg>
+            <canvas id="orbCanvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <h1 id="hero-title" class="reveal" style="--d:.16s">
+            <span class="line"><span>Ваш собственный</span></span>
+            <span class="line"><span>сайт за <span class="price">999&nbsp;₽</span></span></span>
+          </h1>
+
+          <p class="lede reveal" style="--d:.24s">
+            Лендинг, визитка или портфолио. Быстро, аккуратно,
+            без подписок и конструкторов.
+          </p>
+
+          <div class="actions reveal" style="--d:.32s">
+            <a class="btn btn--light" href="https://t.me/sp77d" target="_blank" rel="noopener">
+              Написать в Telegram
+              <span class="arr" aria-hidden="true">↗</span>
+            </a>
+            <a class="link-underline" href="https://github.com/h9teyou" target="_blank" rel="noopener">
+              GitHub
+              <span class="arr" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="container hero-foot">
+        <a class="scroll-cue" href="#why">
+          <span class="scroll-arrow" aria-hidden="true"></span>
+          <span>Вниз</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="container">
+        <p class="section-eyebrow reveal"><span>01</span> Честно</p>
+        <div class="split">
+          <h2 class="section-title reveal" style="--d:.06s">
+            Почему так дёшево<br>и в чём подвох?
+          </h2>
+          <p class="section-text reveal" style="--d:.12s">
+            <span class="hl">Подвоха нет))</span> Мне просто нужно заполнить
+            портфолио — так что это взаимовыгодно: вы получаете сайт по цене
+            пиццы, я — работу, которую можно показать.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section design" id="design" data-design-scroll data-active="0">
+      <div class="design-pin">
+        <div class="design-words" aria-hidden="true">
+          <span>ЛЮБОЙ</span>
+          <span>СТИЛЬ</span>
+        </div>
+
+        <div class="container design-inner">
+          <div class="design-copy">
+            <p class="section-eyebrow reveal"><span>02</span> Дизайн</p>
+            <h2 class="design-title reveal" style="--d:.06s">
+              Любой дизайн <br><span>на ваш выбор</span>
+            </h2>
+            <p class="design-sub reveal" style="--d:.12s">
+              Минимализм, редакционный, брутализм, стекло — подберу стиль
+              под задачу, а не по шаблону.
+            </p>
+
+            <div class="design-chips reveal" style="--d:.18s" aria-hidden="true">
+              <span>Минимализм</span>
+              <span>Редакционный</span>
+              <span>Брутализм</span>
+              <span>Стекло</span>
+              <span>3D</span>
+            </div>
+
+            <p class="design-note reveal" style="--d:.24s">
+              Референс: <a href="https://godly.design" target="_blank" rel="noopener noreferrer">godly.design</a>
+              · адаптирую любой стиль под ваш проект
+            </p>
+          </div>
+
+          <div class="design-stage">
+            <div class="design-device">
+              <div class="design-screen">
+                <picture>
+                  <source srcset="design_menu.webp" type="image/webp">
+                  <img src="design_menu.jpg" alt="Экран macOS с галереей сайтов Godly.design: разные стили и направления" width="1600" height="1000" loading="lazy" decoding="async">
+                </picture>
+                <span class="design-sheen" aria-hidden="true"></span>
+              </div>
+
+              <div class="design-reflection" aria-hidden="true">
+                <picture>
+                  <source srcset="design_menu.webp" type="image/webp">
+                  <img src="design_menu.jpg" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pluses" id="pluses">
+      <div class="container">
+        <p class="section-eyebrow reveal"><span>03</span> Что входит</p>
+        <h2 class="sr-only">Что входит</h2>
+
+        <div class="plus-list">
+          <article class="plus reveal" style="--d:.04s">
+            <span class="plus-num">01</span>
+            <p><strong>Фиксированные 999 ₽.</strong> Без «от», без доплат за адаптив и правки.</p>
+          </article>
+
+          <article class="plus reveal" style="--d:.1s">
+            <span class="plus-num">02</span>
+            <p><strong>Готово за 2–3 дня.</strong> Макет показываю в день обращения.</p>
+          </article>
+
+          <article class="plus reveal" style="--d:.16s">
+            <span class="plus-num">03</span>
+            <p><strong>Сайт полностью ваш.</strong> Отдаю код и исходники — никаких подписок и конструкторов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final" id="contact">
+      <div class="container">
+        <p class="section-eyebrow reveal"><span>04</span> Контакт</p>
+        <h2 class="final-title reveal" style="--d:.06s">
+          Напишите —<br>отвечу сегодня.
+        </h2>
+
+        <div class="final-links reveal" style="--d:.14s">
+          <a class="big-link" href="https://t.me/sp77d" target="_blank" rel="noopener">
+            @sp77d
+            <span class="arr" aria-hidden="true">↗</span>
+          </a>
+          <a class="quiet-link" href="https://github.com/h9teyou" target="_blank" rel="noopener">
+            github.com/h9teyou
+            <span class="arr" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Cicada — веб-дизайн и разработка</span>
+      <span class="footer-meta">Сайты · интерфейсы · digital-визитки</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
